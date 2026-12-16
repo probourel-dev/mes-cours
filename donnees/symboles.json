@@ -9,6 +9,20 @@
   "source": "ft",
   "symbole": "FR0007001581:EUR"
  },
+ "FR0010011171": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "FR0010011171:EUR"
+ },
+ "FR0010107953": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "FR0010107953:EUR"
+ },
+ "FR0010148981": {
+  "source": "quefondos",
+  "symbole": "FR0010148981"
+ },
  "FR0010230490": {
   "kind": "funds",
   "source": "ft",
@@ -29,6 +43,16 @@
   "source": "ft",
   "symbole": "FR0010560037:EUR"
  },
+ "FR0010655712": {
+  "kind": "etfs",
+  "source": "ft",
+  "symbole": "CG1:PAR:EUR"
+ },
+ "FR0011147594": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "FR0011147594:EUR"
+ },
  "FR0011176627": {
   "kind": "funds",
   "source": "ft",
@@ -44,15 +68,44 @@
   "source": "ft",
   "symbole": "FR0011482686:EUR"
  },
+ "FR0011550193": {
+  "kind": "etfs",
+  "source": "ft",
+  "symbole": "ETSZ:FRA:EUR"
+ },
+ "FR0011630557": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "FR0011630557:EUR"
+ },
  "FR0013332418": {
   "kind": "funds",
   "source": "ft",
   "symbole": "FR0013332418:EUR"
  },
+ "FR0013393329": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "FR0013393329:EUR"
+ },
  "FR0013416716": {
   "kind": "etfs",
   "source": "ft",
   "symbole": "GLDA:FRA:EUR"
+ },
+ "FR0013505450": {
+  "source": "quefondos",
+  "symbole": "FR0013505450"
+ },
+ "FR0014003IY1": {
+  "kind": "etfs",
+  "source": "ft",
+  "symbole": "WLDC:MIL:EUR"
+ },
+ "FR00140081Y1": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "FR00140081Y1:EUR"
  },
  "FR0014008M99": {
   "kind": "funds",
@@ -74,10 +127,20 @@
   "source": "ft",
   "symbole": "FR001400EZY8:EUR"
  },
+ "FR001400GXY8": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "FR001400GXY8:EUR"
+ },
  "FR001400K2B5": {
   "kind": "funds",
   "source": "ft",
   "symbole": "FR001400K2B5:EUR"
+ },
+ "FR001400KAV4": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "FR001400KAV4:EUR"
  },
  "FR001400S0Q9": {
   "kind": "funds",
@@ -94,20 +157,55 @@
   "source": "ft",
   "symbole": "DFND:MIL:EUR"
  },
+ "IE00B441G979": {
+  "kind": "etfs",
+  "source": "ft",
+  "symbole": "IBCH:FRA:EUR"
+ },
+ "IE00B4K48X80": {
+  "kind": "etfs",
+  "source": "ft",
+  "symbole": "EUNK:FRA:EUR"
+ },
+ "IE00B5BMR087": {
+  "kind": "etfs",
+  "source": "ft",
+  "symbole": "SXR8:FRA:EUR"
+ },
  "IE00BF20LF40": {
   "kind": "etfs",
   "source": "ft",
   "symbole": "EUMD:LSE:EUR"
+ },
+ "IE00BF2N0561": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "IE00BF2N0561:EUR"
  },
  "IE00BF2N0785": {
   "kind": "funds",
   "source": "ft",
   "symbole": "IE00BF2N0785:EUR"
  },
+ "IE00BGHQ0G80": {
+  "kind": "etfs",
+  "source": "ft",
+  "symbole": "XMAW:FRA:EUR"
+ },
  "IE00BGV5VN51": {
   "kind": "etfs",
   "source": "ft",
   "symbole": "XAIX:FRA:EUR"
+ },
+ "IE00BMDKNW35": {
+  "kind": "etfs",
+  "source": "ft",
+  "symbole": "DAVV:FRA:EUR"
+ },
+ "LU0115773425": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "LU0115773425:EUR"
  },
  "LU0159052710": {
   "kind": "funds",
@@ -118,20 +216,54 @@
   "source": "quefondos",
   "symbole": "LU0171305526"
  },
+ "LU0235308482": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "LU0235308482:EUR"
+ },
  "LU0284396289": {
   "kind": "funds",
   "source": "ft",
   "symbole": "LU0284396289:EUR"
+ },
+ "LU0300834669": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "LU0300834669:EUR"
+ },
+ "LU0336083810": {
+  "source": "quefondos",
+  "symbole": "LU0336083810"
  },
  "LU0496786574": {
   "kind": "etfs",
   "source": "ft",
   "symbole": "0MVP:LSE:EUR"
  },
+ "LU0823394852": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "LU0823394852:EUR"
+ },
+ "LU1135865084": {
+  "kind": "etfs",
+  "source": "ft",
+  "symbole": "SP5C:PAR:EUR"
+ },
+ "LU1164219682": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "LU1164219682:EUR"
+ },
  "LU1165644672": {
   "kind": "funds",
   "source": "ft",
   "symbole": "LU1165644672:EUR"
+ },
+ "LU1261432659": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "LU1261432659:EUR"
  },
  "LU1379103812": {
   "kind": "funds",
@@ -142,10 +274,30 @@
   "source": "quefondos",
   "symbole": "LU1623762843"
  },
+ "LU1623763221": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "LU1623763221:EUR"
+ },
  "LU1670707527": {
   "kind": "funds",
   "source": "ft",
   "symbole": "LU1670707527:EUR"
+ },
+ "LU1681038243": {
+  "kind": "etfs",
+  "source": "ft",
+  "symbole": "6AQQ:FRA:EUR"
+ },
+ "LU1681041973": {
+  "kind": "etfs",
+  "source": "ft",
+  "symbole": "CD9:PAR:EUR"
+ },
+ "LU1681042435": {
+  "kind": "etfs",
+  "source": "ft",
+  "symbole": "CG9:PAR:EUR"
  },
  "LU1681042518": {
   "kind": "etfs",
@@ -157,6 +309,11 @@
   "source": "ft",
   "symbole": "AMEW:FRA:EUR"
  },
+ "LU1694789535": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "LU1694789535:EUR"
+ },
  "LU1829221024": {
   "kind": "etfs",
   "source": "ft",
@@ -166,5 +323,10 @@
   "kind": "funds",
   "source": "ft",
   "symbole": "LU1876459303:EUR"
+ },
+ "NL0000289783": {
+  "kind": "funds",
+  "source": "ft",
+  "symbole": "NL0000289783:EUR"
  }
 }
