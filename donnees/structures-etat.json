@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T15:11:03Z",
+ "at": "2026-12-17T16:15:43Z",
  "produits": {
   "FRSG00017OC1": {
    "nom": "Rendement Taux Trimestriel Avril 2026",
@@ -166,12 +166,76 @@
   },
   "FR3CIBFS8468": {
    "nom": "Influence CMS Avril 2025",
-   "emetteur": "Crédit Agricole CIB",
-   "type": "inconnu",
+   "emetteur": "Crédit Agricole CIB Financial Solutions (garant Crédit Agricole CIB)",
+   "type": "coupon_conditionnel",
    "sousJacent": "cms10",
-   "source": "Sous-jacent CMS EUR 10 ans, objectif 6 %/an, 10 ans, constatation trimestrielle (aggrega.fr) ; seuils à lire dans le DIC (site Crédit Agricole CIB en erreur le 17/12/2026)",
-   "etat": "inconnu",
-   "texte": "Conditions à compléter : le DIC n'a pas pu être lu. CMS 10 ans à 3,270 % le 17/12/2026."
+   "source": "Conditions définitives Crédit Agricole CIB (documentation.ca-cib.com, souche 5716, lues le 17/12/2026) : coupon 1,50 % par trimestre si le CMS EUR 10 ans est à 2,90 % ou moins ; remboursement anticipé à 100 % si à 2,20 % ou moins (partie A, 16 a iv), constatations n° 4 à 47 ; échéance 27/04/2037",
+   "niveau": 3.27,
+   "niveauDate": "2026-12-17",
+   "niveauSource": "bluegamma",
+   "seuilCoupon": 2.9,
+   "seuilRappel": 2.2,
+   "coupon": 1.5,
+   "couponPeriode": "par trimestre",
+   "constatations": [
+    {
+     "date": "2025-07-11",
+     "niveau": 2.69,
+     "source": "bluegamma (clôture)",
+     "coupon": true,
+     "rappel": null,
+     "aConfirmer": false
+    },
+    {
+     "date": "2025-10-13",
+     "niveau": 2.64,
+     "source": "bluegamma (clôture)",
+     "coupon": true,
+     "rappel": null,
+     "aConfirmer": false
+    },
+    {
+     "date": "2026-01-12",
+     "niveau": 2.85,
+     "source": "bluegamma (clôture)",
+     "coupon": true,
+     "rappel": null,
+     "aConfirmer": true
+    },
+    {
+     "date": "2026-04-13",
+     "niveau": 3.14,
+     "source": "bluegamma (clôture)",
+     "coupon": false,
+     "rappel": false,
+     "aConfirmer": false
+    },
+    {
+     "date": "2026-07-13",
+     "niveau": 3.14,
+     "source": "bluegamma (clôture)",
+     "coupon": false,
+     "rappel": false,
+     "aConfirmer": false
+    },
+    {
+     "date": "2026-10-12",
+     "niveau": 3.57,
+     "source": "bluegamma (clôture)",
+     "coupon": false,
+     "rappel": false,
+     "aConfirmer": false
+    }
+   ],
+   "couponsEnregistres": 2,
+   "couponsManques": 3,
+   "couponsInconnus": 1,
+   "gainEnregistre": 3.0,
+   "ecartCoupon": 0.37,
+   "ecartRappel": 1.07,
+   "etat": "ko",
+   "prochaine": "2027-01-11",
+   "texte": "CMS 10 ans à 3,270 % le 17/12/2026, seuil du coupon à 2,90 % : condition non remplie, il manque 0,37 point. Coupons enregistrés : 2 sur 6 (1 à vérifier), soit 3 % du capital. Prochaine constatation le 11/01/2027 ; remboursement anticipé si le taux est à 2,20 % ou moins."
   },
   "FRSG00030PZ2": {
    "nom": "Note Taux Fixe Décembre 2026",
