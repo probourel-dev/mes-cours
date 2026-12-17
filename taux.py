@@ -4,8 +4,8 @@
 Sorties : donnees/taux.json             dernier niveau connu de chaque taux {valeur (%), date, source}
           donnees/taux-historique.csv   date;taux;valeur;source (une ligne par date et par taux, jamais en double)
 Sources : Euribor  -> Banque de Finlande (fixings officiels EMMI, publiés avec 24 h de retard), secours euribor-rates.eu
-          TEC 10   -> Banque de France (indices obligataires CNO-TEC, page datée de chaque publication)
-          CMS 10 ans -> bluegamma.io (niveau de marché du swap EUR 10 ans ; le fixing officiel ICE peut différer de quelques centièmes)
+          TEC 10   -> Banque de France (fichier Webstat des taux de l'échéance constante, série quotidienne)
+          CMS 10 ans -> bluegamma.io (clôtures du swap EUR 10 ans ; le fixing officiel ICE de 11 h peut différer de quelques centièmes)
 Un taux introuvable garde sa dernière valeur et est signalé dans taux.json (« manquants »).
 """
 import csv
@@ -89,76 +89,62 @@ def euribor_rates_eu():
     return out
 
 
-_dernier_html = [""]
-_vu = [0]
+WEBSTAT_TEC = "https://webstat.banque-france.fr/export/csv-columns/fr/selection/5385693"
 
 
-def tec10_page(jour):
-    """Page « Indices obligataires » de la Banque de France publiée ce jour-là : 5 dates et leur TEC 10."""
-    try:
-        _dernier_html[0] = get(f"https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-{jour.isoformat()}", tries=1)
-        t = texte(_dernier_html[0])
-    except Exception as e:
-        if DEBUG:
-            print(f"[debug bdf {jour}] {e}")
-        return []
-    montrer(f"bdf {jour}", t, ["TEC10"])
-    if DEBUG and not _vu[0]:
-        _vu[0] = 1
-        for u in sorted(set(re.findall(r'https://webstat\.banque-france\.fr/export/[^"]+', _dernier_html[0]))):
-            try:
-                c = get(u, tries=1)
-                print(f"[debug webstat] {u} ->", c[:700].replace("\n", " ¶ "))
-            except Exception as e:
-                print(f"[debug webstat] {u} -> {e}")
-    if False:
-        print(f"[debug bdf liens {jour}]", sorted(set(re.findall(r'href="([^"]+)"', h_page := _dernier_html[0])) & set(x for x in re.findall(r'href="([^"]+)"', _dernier_html[0]) if re.search(r"(?i)xls|csv|histor|telecharg|download|zip|webstat", x)))[:15])
-    i = t.find("TEC10")
-    if i < 0:
-        return []
-    dates = re.findall(r"(\d{2})/(\d{2})/(20\d\d)", t[max(0, i - 900):i])[-5:]
-    m = re.search(r"TEC10\s*((?:\|?\s*(?:-?\d+,\d+|-)\s*){5})", t[i:i + 200])
-    if not m or len(dates) != 5:
-        return []
-    vals = re.findall(r"-?\d+,\d+|(?<![\d,])-(?![\d])", m.group(1))
-    return [(f"{a}-{mo}-{j}", "tec10", nombre(v), "Banque de France")
-            for (j, mo, a), v in zip(dates, vals) if v != "-"]
-
-
-def tec10(jours_voulus=()):
-    """Dernière publication (en remontant jusqu'à 25 jours), plus les pages couvrant les dates demandées."""
-    out, aujourd = [], datetime.date.today()
-    for k in range(25):
-        r = tec10_page(aujourd - datetime.timedelta(days=k))
-        if r:
-            out += r
-            break
-    for d in jours_voulus:
-        for k in range(0, 7):  # la page du jour, ou l'une des suivantes, porte cette date
-            r = tec10_page(d + datetime.timedelta(days=k))
-            if any(x[0] == d.isoformat() for x in r):
-                out += r
-                break
+def tec10():
+    """Fichier Webstat de la Banque de France (export public des taux TEC quotidiens, lien de la page « Indices
+    obligataires ») : colonne « Taux de l'Echéance Constante - 10 ans », une ligne par jour."""
+    c = get(WEBSTAT_TEC)
+    lignes = [l.split(";") for l in c.lstrip("\ufeff").splitlines()]
+    col = next((i for i, x in enumerate(lignes[0]) if "Constante - 10 ans" in x), None)
+    if col is None:
+        raise ValueError("colonne TEC 10 absente du fichier Webstat")
+    out = []
+    for l in lignes[1:]:
+        if len(l) <= col:
+            continue
+        m = re.match(r"(\d{2})/(\d{2})/(20\d\d)$|(20\d\d)-(\d{2})-(\d{2})$", l[0].strip())
+        v = l[col].strip().replace(",", ".")
+        if not m or not re.match(r"^-?\d+(\.\d+)?$", v):
+            continue
+        d = f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m.group(1) else f"{m.group(4)}-{m.group(5)}-{m.group(6)}"
+        out.append((d, "tec10", float(v), "Banque de France"))
+    if DEBUG:
+        print("[debug webstat] lignes", len(lignes), "| exemples", lignes[1:6], "| derniers", out[-3:] if out else None)
     return out
 
 
 def cms10():
-    """bluegamma.io : série quotidienne du CMS EUR 10 ans embarquée dans la page (graphique), sinon le tableau
-    « aujourd'hui / il y a 1 semaine / 1 mois / 1 an »."""
+    """bluegamma.io : série quotidienne du CMS EUR 10 ans embarquée dans le graphique de la page (clôtures depuis 2024),
+    complétée par le tableau « aujourd'hui / il y a 1 semaine / 1 mois / 1 an » pour le jour même."""
     h = get("https://www.bluegamma.io/swap-rates/taux-cms-10-ans")
     t = texte(h)
-    out = []
+    out, vus = [], set()
     i = h.find("initialData")
-    if DEBUG:
-        brut = h[i:i + 80000].replace('\\\\', '').replace('\\"', '"') if i >= 0 else "absent"
-        k = brut.find('"],')
-        print("[debug bluegamma] nb dates", brut[:k].count("Z"), "| apres dates ->", brut[k:k + 700])
+    if i >= 0:
+        brut = h[i:i + 120000].replace("\\\\", "").replace('\\"', '"')
+        m = re.match(r'initialData"\s*:\s*\[\[([^\]]*)\],\s*\[([^\]]*)\]', brut)
+        if m:
+            dates = re.findall(r'"(20\d\d-\d\d-\d\d)T', m.group(1))
+            vals = [float(x) for x in re.findall(r"-?\d+(?:\.\d+)?", m.group(2))]
+            if len(dates) == len(vals):
+                for d, v in zip(dates, vals):
+                    if datetime.date.fromisoformat(d).weekday() < 5 and d not in vus:
+                        vus.add(d)
+                        out.append((d, "cms10", v, "bluegamma (clôture)"))
     mois = {"janv.": 1, "févr.": 2, "mars": 3, "avr.": 4, "mai": 5, "juin": 6, "juil.": 7, "août": 8, "sept.": 9, "oct.": 10, "nov.": 11, "déc.": 12}
-    ds = re.findall(r"(\d{1,2}) (janv\.|févr\.|mars|avr\.|mai|juin|juil\.|août|sept\.|oct\.|nov\.|déc\.) (20\d\d)", t[t.find("Aujourd'hui"):t.find("Aujourd'hui") + 200])[:4]
+    k = t.find("Aujourd'hui")
+    ds = re.findall(r"(\d{1,2}) (janv\.|févr\.|mars|avr\.|mai|juin|juil\.|août|sept\.|oct\.|nov\.|déc\.) (20\d\d)", t[k:k + 200])[:4]
     m = re.search(r"10 ans Débloquer → ((?:\s*\d+,\d+ %){4})", t)
     if m and len(ds) == 4:
         for (j, mo, a), v in zip(ds, re.findall(r"\d+,\d+", m.group(1))):
-            out.append((datetime.date(int(a), mois[mo], int(j)).isoformat(), "cms10", nombre(v), "bluegamma"))
+            d = datetime.date(int(a), mois[mo], int(j)).isoformat()
+            if d not in vus:
+                vus.add(d)
+                out.append((d, "cms10", nombre(v), "bluegamma"))
+    if DEBUG:
+        print("[debug bluegamma] valeurs", len(out), "| exemples", [x for x in out if x[0] in ("2025-11-11", "2026-02-11", "2026-05-11", "2026-08-11", "2026-11-11", "2026-12-10", "2026-11-17")])
     return out
 
 
@@ -170,18 +156,9 @@ def main():
             for r in csv.reader(f, delimiter=";"):
                 if len(r) == 4 and r[0] != "date":
                     lignes[(r[0], r[1])] = (float(r[2]), r[3])
-    voulus = []
-    obs = ROOT / "structures.json"
-    if obs.exists():  # dates de constatation passées sur le TEC 10, à relever si absentes
-        for p in json.loads(obs.read_text()).get("produits", []):
-            if p.get("sousJacent") == "tec10":
-                for d in p.get("constatations", []):
-                    dd = datetime.date.fromisoformat(d)
-                    if dd <= datetime.date.today() and (d, "tec10") not in lignes:
-                        voulus.append(dd)
     nouveaux, sources_ko = [], []
     for nom, f in (("euribor (Banque de Finlande)", euribor_finlande), ("euribor (euribor-rates.eu)", euribor_rates_eu),
-                   ("TEC 10", lambda: tec10(voulus)), ("CMS 10 ans", cms10)):
+                   ("TEC 10", tec10), ("CMS 10 ans", cms10)):
         try:
             r = f()
         except Exception as e:
@@ -191,7 +168,7 @@ def main():
         if not r:
             sources_ko.append(nom)
         for d, cle, v, src in r:
-            if (d, cle) not in lignes or lignes[(d, cle)][1] != "Banque de Finlande":  # le fixing officiel prime
+            if (d, cle) not in lignes or lignes[(d, cle)][1] not in ("Banque de Finlande", "Banque de France") or src == lignes[(d, cle)][1]:
                 if (d, cle) not in lignes:
                     nouveaux.append((d, cle))
                 lignes[(d, cle)] = (round(v, 4), src)
@@ -210,7 +187,7 @@ def main():
                 manquants.append(cle)
         else:
             manquants.append(cle)
-    (D / "taux.json").write_text(json.dumps({"at": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "taux": derniers,
+    (D / "taux.json").write_text(json.dumps({"at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "taux": derniers,
                                              "manquants": manquants, "sourcesEnPanne": sources_ko}, ensure_ascii=False, indent=1))
     print("Derniers :", json.dumps(derniers, ensure_ascii=False), "| nouveaux :", len(nouveaux), "| manquants :", manquants)
 

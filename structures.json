@@ -12,8 +12,8 @@
    "couponPeriode": "par trimestre",
    "memoire": "cumulés, versés au remboursement",
    "seuilRappel": 2.25,
-   "rappelDes": "23/04/2027",
-   "rappelJusqua": "25/01/2038",
+   "rappelDes": "2027-04-23",
+   "rappelJusqua": "2038-01-25",
    "echeance": "2038-04-30",
    "capitalEcheance": 100,
    "constatations": [
