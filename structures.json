@@ -282,6 +282,19 @@
    "echeance": "2038-12-31",
    "capitalEcheance": 100,
    "source": "Brochure SG Note Taux Fixe Décembre 2026"
+  },
+  {
+   "isin": "FRSG00030QH8",
+   "nom": "Note Taux Fixe G Décembre 2026",
+   "emetteur": "Société Générale",
+   "type": "fixe",
+   "gain": 1.375,
+   "gainPeriode": "par trimestre",
+   "emission": "2026-12-30",
+   "rappelEmetteurDes": "2027-12-30",
+   "echeance": "2038-12-30",
+   "capitalEcheance": 100,
+   "source": "DIC Generali Patrimoine du 09/10/2026 (invest.generali.fr/ICONE/FRSG00030QH8.pdf) : 100 % + 1,375 % par trimestre écoulé au rappel, coupon final 66 % au 30/12/2038, capital protégé à l'échéance seulement"
   }
  ]
 }
