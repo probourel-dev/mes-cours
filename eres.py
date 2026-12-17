@@ -43,17 +43,31 @@ def main():
     essai = "--essai" in sys.argv
     codes = [l.split("#")[0].strip() for l in (ROOT / "fcpe.txt").read_text().splitlines()]
     codes = sorted({c for c in codes if CODE.match(c)})
+    if essai:
+        codes = codes[:2]
     from playwright.sync_api import sync_playwright
     limite = (datetime.date.today() - datetime.timedelta(days=10)).isoformat()
-    res, manquants, notes = {}, [], {}
+    res, manquants, notes, diag, reseau = {}, [], {}, None, []
     with sync_playwright() as p:
         nav = p.chromium.launch()
         page = nav.new_page(locale="fr-FR")
+        page.on("response", lambda r: reseau.append(f"{r.status} {r.url.split('?')[0][:90]}") if "eres-group.com" not in r.url else None)
+        page.on("console", lambda m: reseau.append(f"console {m.type}: {m.text[:120]}") if m.type in ("error", "warning") else None)
         for code in codes:
             try:
                 r, note = lire_carte(page, code)
             except Exception as e:
                 r, note = None, f"{type(e).__name__}: {str(e)[:150]}"
+                if essai and not diag:
+                    diag = page.evaluate("""() => {
+                        const fc = document.querySelector('fund-card');
+                        const btns = [...document.querySelectorAll('button,a')].map(b => b.innerText.trim()).filter(t => t && t.length < 40 && /accept|refus|cookie|consent|continuer|param/i.test(t));
+                        const scripts = [...document.scripts].map(s => s.src).filter(s => s && !s.includes('eres-group.com')).map(s => s.split('?')[0]);
+                        return {title: document.title, fundCard: !!fc, shadow: fc && fc.shadowRoot ? fc.shadowRoot.textContent.slice(0, 200) : null,
+                                defined: !!customElements.get('fund-card'), boutons: btns.slice(0, 10), scripts: scripts.slice(0, 15),
+                                debut: document.body.innerText.slice(0, 400)};
+                    }""")
+                    diag["reseau"] = reseau[-15:]
             if r and r["date"] < limite:
                 r, note = None, f"valeur trop ancienne ({r['date']})"
             if r:
@@ -65,7 +79,7 @@ def main():
     at = datetime.datetime.utcnow().replace(microsecond=0).isoformat() + "Z"
     print(f"{len(res)}/{len(codes)} valeurs Eres trouvées ; manquants : {', '.join(manquants) or 'aucun'}")
     if essai:
-        (D / "eres-essai.json").write_text(json.dumps({"at": at, "trouves": res, "manquants": manquants, "notes": notes},
+        (D / "eres-essai.json").write_text(json.dumps({"at": at, "trouves": res, "manquants": manquants, "notes": notes, "diag": diag},
                                                       ensure_ascii=False, indent=1))
         return 0
     derniers = json.loads((D / "derniers.json").read_text()) if (D / "derniers.json").exists() else {}
