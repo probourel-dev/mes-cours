@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T14:48:04Z",
+ "at": "2026-12-17T14:54:04Z",
  "taux": {
   "euribor3m": {
    "valeur": 2.951,
@@ -11,18 +11,19 @@
    "date": "2026-12-16",
    "source": "Banque de Finlande"
   },
+  "cms10": {
+   "valeur": 3.27,
+   "date": "2026-12-17",
+   "source": "bluegamma"
+  },
   "tec10": {
-   "valeur": 3.58,
-   "date": "2025-12-12",
+   "valeur": 4.489,
+   "date": "2026-12-07",
    "source": "Banque de France"
   }
  },
  "manquants": [
-  "cms10",
   "tec10"
  ],
- "sourcesEnPanne": [
-  "euribor (euribor-rates.eu)",
-  "CMS 10 ans"
- ]
+ "sourcesEnPanne": []
 }

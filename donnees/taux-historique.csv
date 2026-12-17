@@ -4,8 +4,10 @@ date;taux;valeur;source
 2025-12-10;tec10;3.61;Banque de France
 2025-12-11;tec10;3.59;Banque de France
 2025-12-12;tec10;3.58;Banque de France
+2025-12-17;cms10;2.94;bluegamma
 2026-07-23;euribor12m;2.947;euribor-rates.eu (EMMI)
 2026-10-23;euribor12m;3.267;euribor.com.es (EMMI)
+2026-11-17;cms10;3.45;bluegamma
 2026-11-18;euribor12m;3.351;Banque de Finlande
 2026-11-18;euribor3m;2.825;Banque de Finlande
 2026-11-19;euribor12m;3.343;Banque de Finlande
@@ -26,18 +28,24 @@ date;taux;valeur;source
 2026-11-30;euribor3m;2.789;Banque de Finlande
 2026-12-01;euribor12m;3.324;Banque de Finlande
 2026-12-01;euribor3m;2.783;Banque de Finlande
+2026-12-01;tec10;4.669;Banque de France
 2026-12-02;euribor12m;3.322;Banque de Finlande
 2026-12-02;euribor3m;2.787;Banque de Finlande
+2026-12-02;tec10;4.686;Banque de France
 2026-12-03;euribor12m;3.359;Banque de Finlande
 2026-12-03;euribor3m;2.767;Banque de Finlande
+2026-12-03;tec10;4.573;Banque de France
 2026-12-04;euribor12m;3.359;Banque de Finlande
 2026-12-04;euribor3m;2.745;Banque de Finlande
+2026-12-04;tec10;4.568;Banque de France
 2026-12-07;euribor12m;3.315;Banque de Finlande
 2026-12-07;euribor3m;2.735;Banque de Finlande
+2026-12-07;tec10;4.489;Banque de France
 2026-12-08;euribor12m;3.303;Banque de Finlande
 2026-12-08;euribor3m;2.753;Banque de Finlande
 2026-12-09;euribor12m;3.296;Banque de Finlande
 2026-12-09;euribor3m;2.776;Banque de Finlande
+2026-12-10;cms10;3.25;bluegamma
 2026-12-10;euribor12m;3.281;Banque de Finlande
 2026-12-10;euribor3m;2.812;Banque de Finlande
 2026-12-11;euribor12m;3.298;Banque de Finlande
@@ -48,3 +56,4 @@ date;taux;valeur;source
 2026-12-15;euribor3m;2.941;Banque de Finlande
 2026-12-16;euribor12m;3.323;Banque de Finlande
 2026-12-16;euribor3m;2.951;Banque de Finlande
+2026-12-17;cms10;3.27;bluegamma

@@ -49,7 +49,7 @@
   "symbole": "FR0010230490:EUR"
  },
  "FR0010261198": {
-  "cours": 243.95,
+  "cours": 243.7,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
@@ -280,7 +280,7 @@
   "symbole": "SXR8:FRA:EUR"
  },
  "IE00BF20LF40": {
-  "cours": 10.65,
+  "cours": 10.64,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
@@ -301,7 +301,7 @@
   "symbole": "IE00BF2N0785:EUR"
  },
  "IE00BGHQ0G80": {
-  "cours": 49.28,
+  "cours": 49.41,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
@@ -402,7 +402,7 @@
   "symbole": "LU0336083810"
  },
  "LU0496786574": {
-  "cours": 67.85,
+  "cours": 67.86,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
@@ -514,7 +514,7 @@
   "symbole": "LU1694789535:EUR"
  },
  "LU1829221024": {
-  "cours": 102.04,
+  "cours": 102.18,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
