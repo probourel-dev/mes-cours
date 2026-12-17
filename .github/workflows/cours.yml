@@ -1,11 +1,11 @@
-# Cours de clôture des ISIN de isins.txt : chaque soir de semaine, et à chaque changement de la liste ou du script.
+# Cours de clôture des ISIN de isins.txt et taux de référence des produits structurés : chaque soir de semaine, et à chaque changement.
 name: Cours
 on:
   schedule:
     - cron: "40 19 * * 1-5"   # 20 h 40 à Paris l'hiver, 21 h 40 l'été : après les publications du soir
   push:
     branches: [main]
-    paths: ["isins.txt", "recuperer.py", ".github/workflows/cours.yml"]
+    paths: ["isins.txt", "recuperer.py", "taux.py", "structures.json", "structures.py", ".github/workflows/cours.yml"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -20,6 +20,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Récupérer les cours
         run: python3 recuperer.py
+      - name: Relever les taux des produits structurés
+        run: python3 taux.py ${{ github.event_name == 'push' && '--debug' || '' }}
       - name: Enregistrer
         run: |
           git config user.name "github-actions[bot]"
