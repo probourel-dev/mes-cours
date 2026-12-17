@@ -1,0 +1,33 @@
+# Essai de lecture des valeurs des FCPE Eres (eres.py --essai) : n'écrit que donnees/eres-essai.json.
+name: Essai Eres
+on:
+  push:
+    branches: [main]
+    paths: ["eres.py", "fcpe.txt", ".github/workflows/eres-essai.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cours
+  cancel-in-progress: false
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Navigateur sans fenêtre
+        run: |
+          pip install -q playwright==1.49.1
+          python3 -m playwright install --with-deps chromium
+      - name: Lire les valeurs Eres (essai)
+        run: python3 eres.py --essai
+      - name: Enregistrer
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add donnees/eres-essai.json
+          if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
+          git commit -m "Essai Eres du $(date -u +%d/%m/%Y)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
