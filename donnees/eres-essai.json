@@ -1,0 +1,32 @@
+{
+ "at": "2026-12-17T17:48:53Z",
+ "trouves": {},
+ "manquants": [
+  "990000095279",
+  "990000095409",
+  "990000095419",
+  "990000103489",
+  "990000111719",
+  "990000118429",
+  "990000118919",
+  "990000118979",
+  "990000121489",
+  "990000123829",
+  "990000133839",
+  "990000200049"
+ ],
+ "notes": {
+  "990000095279": "TimeoutError: Page.wait_for_function: Timeout 45000ms exceeded.",
+  "990000095409": "TimeoutError: Page.wait_for_function: Timeout 45000ms exceeded.",
+  "990000095419": "TimeoutError: Page.wait_for_function: Timeout 45000ms exceeded.",
+  "990000103489": "TimeoutError: Page.wait_for_function: Timeout 45000ms exceeded.",
+  "990000111719": "TimeoutError: Page.wait_for_function: Timeout 45000ms exceeded.",
+  "990000118429": "TimeoutError: Page.wait_for_function: Timeout 45000ms exceeded.",
+  "990000118919": "TimeoutError: Page.wait_for_function: Timeout 45000ms exceeded.",
+  "990000118979": "TimeoutError: Page.wait_for_function: Timeout 45000ms exceeded.",
+  "990000121489": "TimeoutError: Page.wait_for_function: Timeout 45000ms exceeded.",
+  "990000123829": "TimeoutError: Page.wait_for_function: Timeout 45000ms exceeded.",
+  "990000133839": "TimeoutError: Page.wait_for_function: Timeout 45000ms exceeded.",
+  "990000200049": "TimeoutError: Page.wait_for_function: Timeout 45000ms exceeded."
+ }
+}
