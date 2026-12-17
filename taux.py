@@ -75,12 +75,13 @@ def euribor_rates_eu():
     """Secours : tableau des taux actuels d'euribor-rates.eu (5 dernières dates)."""
     t = texte(get("https://www.euribor-rates.eu/fr/taux-euribor-actuels/"))
     montrer("euribor-rates", t, ["Euribor 3 mois", "Euribor 12 mois"])
-    i = t.find("Euribor 1 semaine")
-    dates = re.findall(r"(\d{2})/(\d{2})/(20\d\d)", t[max(0, i - 400):i])[-5:]
     out = []
     for cle, lib in (("euribor3m", "Euribor 3 mois"), ("euribor12m", "Euribor 12 mois")):
         m = re.search(re.escape(lib) + r"((?:\s*-?\d+,\d+\s*%){5})", t)
-        if not m or len(dates) != 5:
+        if not m:
+            continue
+        dates = re.findall(r"(\d{2})/(\d{2})/(20\d\d)", t[max(0, m.start() - 1500):m.start()])[-5:]
+        if len(dates) != 5:
             continue
         vals = re.findall(r"-?\d+,\d+", m.group(1))
         for (j, mo, a), v in zip(dates, vals):
@@ -92,7 +93,9 @@ def tec10_page(jour):
     """Page « Indices obligataires » de la Banque de France publiée ce jour-là : 5 dates et leur TEC 10."""
     try:
         t = texte(get(f"https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-{jour.isoformat()}", tries=1))
-    except Exception:
+    except Exception as e:
+        if DEBUG:
+            print(f"[debug bdf {jour}] {e}")
         return []
     montrer(f"bdf {jour}", t, ["TEC10"])
     i = t.find("TEC10")
@@ -108,9 +111,9 @@ def tec10_page(jour):
 
 
 def tec10(jours_voulus=()):
-    """Dernière publication (en remontant jusqu'à 10 jours), plus les pages couvrant les dates demandées."""
+    """Dernière publication (en remontant jusqu'à 25 jours), plus les pages couvrant les dates demandées."""
     out, aujourd = [], datetime.date.today()
-    for k in range(10):
+    for k in range(25):
         r = tec10_page(aujourd - datetime.timedelta(days=k))
         if r:
             out += r
@@ -125,21 +128,21 @@ def tec10(jours_voulus=()):
 
 
 def cms10():
-    """bluegamma.io : niveau du jour du CMS EUR 10 ans ; et sa série si la page l'embarque."""
+    """bluegamma.io : série quotidienne du CMS EUR 10 ans embarquée dans la page (graphique), sinon le tableau
+    « aujourd'hui / il y a 1 semaine / 1 mois / 1 an »."""
     h = get("https://www.bluegamma.io/swap-rates/taux-cms-10-ans")
     t = texte(h)
-    montrer("bluegamma", t, ["Aujourd", "aujourd", "%"])
     out = []
-    # Série embarquée (graphique) : paires date / valeur
-    for m in re.finditer(r'"(?:date|d|x)"\s*:\s*"(20\d\d-\d\d-\d\d)[^"]*"\s*,\s*"(?:value|v|y|rate)"\s*:\s*(-?\d+\.\d+)', h):
-        v = float(m.group(2))
-        out.append((m.group(1), "cms10", v * 100 if v < 0.2 else v, "bluegamma"))
-    if not out:
-        m = re.search(r"[Aa]ujourd'hui[^0-9]{0,80}?(\d{1,2}[.,]\d{2,4})\s*%", t)
-        if m:
-            out.append((datetime.date.today().isoformat(), "cms10", nombre(m.group(1)), "bluegamma"))
+    i = h.find("initialData")
     if DEBUG:
-        print("[debug bluegamma] longueur HTML", len(h), "| extraits json :", re.findall(r'.{60}20\d\d-\d\d-\d\d.{60}', h)[:5])
+        brut = h[i:i + 2500].replace('\\\\', '').replace('\\"', '"') if i >= 0 else "absent"
+        print("[debug bluegamma] initialData ->", brut[:2500])
+    mois = {"janv.": 1, "févr.": 2, "mars": 3, "avr.": 4, "mai": 5, "juin": 6, "juil.": 7, "août": 8, "sept.": 9, "oct.": 10, "nov.": 11, "déc.": 12}
+    ds = re.findall(r"(\d{1,2}) (janv\.|févr\.|mars|avr\.|mai|juin|juil\.|août|sept\.|oct\.|nov\.|déc\.) (20\d\d)", t[t.find("Aujourd'hui"):t.find("Aujourd'hui") + 200])[:4]
+    m = re.search(r"10 ans Débloquer → ((?:\s*\d+,\d+ %){4})", t)
+    if m and len(ds) == 4:
+        for (j, mo, a), v in zip(ds, re.findall(r"\d+,\d+", m.group(1))):
+            out.append((datetime.date(int(a), mois[mo], int(j)).isoformat(), "cms10", nombre(v), "bluegamma"))
     return out
 
 
