@@ -1,0 +1,10 @@
+name: Sonde sources
+on:
+  push:
+    paths: ["sonde/**"]
+jobs:
+  sonde:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 sonde/sonde.py FR0010460493 FR001400AUA7 QUA020029964 FR1459ABD064 FR1459ABE351 FRSG00030QH8 FRSG00030PZ2 FRSG000182B1 FRSG00016AU4 FRSG00017OC1 FR3CIBFS8468 FR3CIBFS6801
