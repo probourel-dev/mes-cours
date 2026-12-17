@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T16:20:14Z",
+ "at": "2026-12-17T16:55:54Z",
  "produits": {
   "FRSG00017OC1": {
    "nom": "Rendement Taux Trimestriel Avril 2026",
@@ -245,6 +245,15 @@
    "source": "Brochure SG Note Taux Fixe Décembre 2026",
    "etat": "fixe",
    "texte": "Gain sans condition de 1,35 % par trimestre, versé au remboursement (au gré de SG dès le 31/12/2027, sinon à l'échéance du 31/12/2038). Émise le 31/12/2026."
+  },
+  "FRSG00030QH8": {
+   "nom": "Note Taux Fixe G Décembre 2026",
+   "emetteur": "Société Générale",
+   "type": "fixe",
+   "sousJacent": null,
+   "source": "DIC Generali Patrimoine du 09/10/2026 (invest.generali.fr/ICONE/FRSG00030QH8.pdf) : 100 % + 1,375 % par trimestre écoulé au rappel, coupon final 66 % au 30/12/2038, capital protégé à l'échéance seulement",
+   "etat": "fixe",
+   "texte": "Gain sans condition de 1,375 % par trimestre, versé au remboursement (au gré de SG dès le 30/12/2027, sinon à l'échéance du 30/12/2038). Émise le 30/12/2026."
   }
  }
 }
