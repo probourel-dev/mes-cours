@@ -90,6 +90,7 @@ def euribor_rates_eu():
 
 
 _dernier_html = [""]
+_vu = [0]
 
 
 def tec10_page(jour):
@@ -102,7 +103,15 @@ def tec10_page(jour):
             print(f"[debug bdf {jour}] {e}")
         return []
     montrer(f"bdf {jour}", t, ["TEC10"])
-    if DEBUG:
+    if DEBUG and not _vu[0]:
+        _vu[0] = 1
+        for u in sorted(set(re.findall(r'https://webstat\.banque-france\.fr/export/[^"]+', _dernier_html[0]))):
+            try:
+                c = get(u, tries=1)
+                print(f"[debug webstat] {u} ->", c[:700].replace("\n", " ¶ "))
+            except Exception as e:
+                print(f"[debug webstat] {u} -> {e}")
+    if False:
         print(f"[debug bdf liens {jour}]", sorted(set(re.findall(r'href="([^"]+)"', h_page := _dernier_html[0])) & set(x for x in re.findall(r'href="([^"]+)"', _dernier_html[0]) if re.search(r"(?i)xls|csv|histor|telecharg|download|zip|webstat", x)))[:15])
     i = t.find("TEC10")
     if i < 0:
@@ -141,9 +150,9 @@ def cms10():
     out = []
     i = h.find("initialData")
     if DEBUG:
-        brut = h[i:i + 2500].replace('\\\\', '').replace('\\"', '"') if i >= 0 else "absent"
-        k = brut.find("]")
-        print("[debug bluegamma] apres dates ->", brut[k:k + 900])
+        brut = h[i:i + 80000].replace('\\\\', '').replace('\\"', '"') if i >= 0 else "absent"
+        k = brut.find('"],')
+        print("[debug bluegamma] nb dates", brut[:k].count("Z"), "| apres dates ->", brut[k:k + 700])
     mois = {"janv.": 1, "févr.": 2, "mars": 3, "avr.": 4, "mai": 5, "juin": 6, "juil.": 7, "août": 8, "sept.": 9, "oct.": 10, "nov.": 11, "déc.": 12}
     ds = re.findall(r"(\d{1,2}) (janv\.|févr\.|mars|avr\.|mai|juin|juil\.|août|sept\.|oct\.|nov\.|déc\.) (20\d\d)", t[t.find("Aujourd'hui"):t.find("Aujourd'hui") + 200])[:4]
     m = re.search(r"10 ans Débloquer → ((?:\s*\d+,\d+ %){4})", t)
