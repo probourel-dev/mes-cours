@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T15:04:34Z",
+ "at": "2026-12-17T15:11:03Z",
  "taux": {
   "euribor3m": {
    "valeur": 2.951,
@@ -17,13 +17,11 @@
    "source": "bluegamma"
   },
   "tec10": {
-   "valeur": 4.489,
-   "date": "2026-12-07",
+   "valeur": 4.488,
+   "date": "2026-12-17",
    "source": "Banque de France"
   }
  },
- "manquants": [
-  "tec10"
- ],
+ "manquants": [],
  "sourcesEnPanne": []
 }

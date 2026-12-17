@@ -1,0 +1,186 @@
+{
+ "at": "2026-12-17T15:11:03Z",
+ "produits": {
+  "FRSG00017OC1": {
+   "nom": "Rendement Taux Trimestriel Avril 2026",
+   "emetteur": "SG Issuer (garant Société Générale)",
+   "type": "coupon_conditionnel",
+   "sousJacent": "euribor12m",
+   "source": "Termes et conditions SG du 26/01/2026 (mail Selencia du 26/02/2026)",
+   "niveau": 3.323,
+   "niveauDate": "2026-12-16",
+   "niveauSource": "Banque de Finlande",
+   "seuilCoupon": 2.6,
+   "seuilRappel": 2.25,
+   "coupon": 1.875,
+   "couponPeriode": "par trimestre",
+   "constatations": [
+    {
+     "date": "2026-07-23",
+     "niveau": 2.947,
+     "source": "euribor-rates.eu (EMMI)",
+     "coupon": false,
+     "rappel": null,
+     "aConfirmer": false
+    },
+    {
+     "date": "2026-10-23",
+     "niveau": 3.267,
+     "source": "euribor.com.es (EMMI)",
+     "coupon": false,
+     "rappel": null,
+     "aConfirmer": false
+    }
+   ],
+   "couponsEnregistres": 0,
+   "couponsManques": 2,
+   "couponsInconnus": 0,
+   "gainEnregistre": 0.0,
+   "ecartCoupon": 0.723,
+   "ecartRappel": 1.073,
+   "etat": "ko",
+   "prochaine": "2027-01-25",
+   "texte": "Euribor 12 mois à 3,323 % le 16/12/2026, seuil du coupon à 2,60 % : condition non remplie, il manque 0,72 point. Coupons enregistrés : 0 sur 2. Prochaine constatation le 25/01/2027 ; remboursement anticipé possible à partir du 23/04/2027 si le taux est à 2,25 % ou moins."
+  },
+  "FRSG000182B1": {
+   "nom": "Rendement Euribor 3 mois Juillet 2026",
+   "emetteur": "SG Issuer (garant Société Générale)",
+   "type": "euribor_inverse",
+   "sousJacent": "euribor3m",
+   "source": "Termes et conditions SG « Rendement Euribor 3 mois Juillet 2026 – in fine » (mail SG du 08/07/2026)",
+   "etat": "ok",
+   "niveau": 2.951,
+   "niveauDate": "2026-12-16",
+   "niveauSource": "Banque de Finlande",
+   "couponIndicatif": 5.049,
+   "gainEnregistre": 6.0,
+   "constatations": [],
+   "prochaine": "2027-08-02",
+   "texte": "Coupon de 6 % acquis pour la 1re année. Avec l'Euribor 3 mois à 2,951 % le 16/12/2026, le coupon des années suivantes serait de 5,05 % par an (8 % moins l'Euribor 3 mois), versé au remboursement. Remboursement possible au gré de SG chaque année, prochaine date le 02/08/2027."
+  },
+  "FRSG00016AU4": {
+   "nom": "Phoenix Taux Trimestriel Août 2025",
+   "emetteur": "SG Issuer (garant Société Générale)",
+   "type": "coupon_conditionnel",
+   "sousJacent": "cms10",
+   "source": "DIC Société Générale (regulatory.sgmarkets.com, 17/12/2026)",
+   "niveau": 3.27,
+   "niveauDate": "2026-12-17",
+   "niveauSource": "bluegamma",
+   "seuilCoupon": 3.1,
+   "seuilRappel": 2.4,
+   "coupon": 1.75,
+   "couponPeriode": "par trimestre",
+   "constatations": [
+    {
+     "date": "2025-11-11",
+     "niveau": 2.68,
+     "source": "bluegamma (clôture)",
+     "coupon": true,
+     "rappel": null,
+     "aConfirmer": false
+    },
+    {
+     "date": "2026-02-11",
+     "niveau": 2.81,
+     "source": "bluegamma (clôture)",
+     "coupon": true,
+     "rappel": null,
+     "aConfirmer": false
+    },
+    {
+     "date": "2026-05-11",
+     "niveau": 3.07,
+     "source": "bluegamma (clôture)",
+     "coupon": true,
+     "rappel": null,
+     "aConfirmer": true
+    },
+    {
+     "date": "2026-08-11",
+     "niveau": 3.19,
+     "source": "bluegamma (clôture)",
+     "coupon": false,
+     "rappel": false,
+     "aConfirmer": false
+    },
+    {
+     "date": "2026-11-11",
+     "niveau": 3.38,
+     "source": "bluegamma (clôture)",
+     "coupon": false,
+     "rappel": false,
+     "aConfirmer": false
+    }
+   ],
+   "couponsEnregistres": 2,
+   "couponsManques": 2,
+   "couponsInconnus": 1,
+   "gainEnregistre": 3.5,
+   "ecartCoupon": 0.17,
+   "ecartRappel": 0.87,
+   "etat": "limite",
+   "prochaine": "2027-02-11",
+   "texte": "CMS 10 ans à 3,270 % le 17/12/2026, seuil du coupon à 3,10 % : condition non remplie, il manque 0,17 point. Coupons enregistrés : 2 sur 5 (1 à vérifier), soit 3,5 % du capital. Prochaine constatation le 11/02/2027 ; remboursement anticipé si le taux est à 2,40 % ou moins."
+  },
+  "FR3CIBFS6801": {
+   "nom": "Taux Rendement Décembre 2024",
+   "emetteur": "Crédit Agricole CIB",
+   "type": "coupon_conditionnel",
+   "sousJacent": "tec10",
+   "source": "DIC Crédit Agricole CIB (documentation.ca-cib.com, 17/12/2026)",
+   "niveau": 4.488,
+   "niveauDate": "2026-12-17",
+   "niveauSource": "Banque de France",
+   "seuilCoupon": 3.35,
+   "seuilRappel": 2.4,
+   "coupon": 7.3,
+   "couponPeriode": "par an",
+   "constatations": [
+    {
+     "date": "2025-12-12",
+     "niveau": 3.58,
+     "source": "Banque de France",
+     "coupon": false,
+     "rappel": false,
+     "aConfirmer": false
+    },
+    {
+     "date": "2026-12-15",
+     "niveau": 4.396,
+     "source": "Banque de France",
+     "coupon": false,
+     "rappel": false,
+     "aConfirmer": false
+    }
+   ],
+   "couponsEnregistres": 0,
+   "couponsManques": 2,
+   "couponsInconnus": 0,
+   "gainEnregistre": 0.0,
+   "ecartCoupon": 1.138,
+   "ecartRappel": 2.088,
+   "etat": "ko",
+   "prochaine": "2027-12-16",
+   "texte": "TEC 10 à 4,488 % le 17/12/2026, seuil du coupon à 3,35 % : condition non remplie, il manque 1,14 point. Coupons enregistrés : 0 sur 2. Prochaine constatation le 16/12/2027 ; remboursement anticipé si le taux est à 2,40 % ou moins."
+  },
+  "FR3CIBFS8468": {
+   "nom": "Influence CMS Avril 2025",
+   "emetteur": "Crédit Agricole CIB",
+   "type": "inconnu",
+   "sousJacent": "cms10",
+   "source": "Sous-jacent CMS EUR 10 ans, objectif 6 %/an, 10 ans, constatation trimestrielle (aggrega.fr) ; seuils à lire dans le DIC (site Crédit Agricole CIB en erreur le 17/12/2026)",
+   "etat": "inconnu",
+   "texte": "Conditions à compléter : le DIC n'a pas pu être lu. CMS 10 ans à 3,270 % le 17/12/2026."
+  },
+  "FRSG00030PZ2": {
+   "nom": "Note Taux Fixe Décembre 2026",
+   "emetteur": "SG Issuer (garant Société Générale)",
+   "type": "fixe",
+   "sousJacent": null,
+   "source": "Brochure SG Note Taux Fixe Décembre 2026",
+   "etat": "fixe",
+   "texte": "Gain sans condition de 1,35 % par trimestre, versé au remboursement (au gré de SG dès le 31/12/2027, sinon à l'échéance du 31/12/2038). Émise le 31/12/2026."
+  }
+ }
+}
