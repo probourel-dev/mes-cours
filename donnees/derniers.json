@@ -21,8 +21,8 @@
   "symbole": "FR0007001581:EUR"
  },
  "FR0010011171": {
-  "cours": 114.97,
-  "date": "2026-12-15",
+  "cours": 115.11,
+  "date": "2026-12-16",
   "devise": "EUR",
   "source": "ft",
   "symbole": "FR0010011171:EUR"
@@ -49,14 +49,14 @@
   "symbole": "FR0010230490:EUR"
  },
  "FR0010261198": {
-  "cours": 244.3,
+  "cours": 244.75,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
   "symbole": "LYY5:FRA:EUR"
  },
  "FR0010315770": {
-  "cours": 423.27,
+  "cours": 423.84,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
@@ -70,8 +70,8 @@
   "symbole": "FR0010479931:EUR"
  },
  "FR0010560037": {
-  "cours": 223.58,
-  "date": "2026-12-15",
+  "cours": 223.19,
+  "date": "2026-12-16",
   "devise": "EUR",
   "source": "ft",
   "symbole": "FR0010560037:EUR"
@@ -84,7 +84,7 @@
   "symbole": "FR0010590950:EUR"
  },
  "FR0010655712": {
-  "cours": 442.7,
+  "cours": 444.1,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
@@ -140,14 +140,14 @@
   "symbole": "FR0013332418:EUR"
  },
  "FR0013393329": {
-  "cours": 154.0,
-  "date": "2026-12-15",
+  "cours": 156.07,
+  "date": "2026-12-16",
   "devise": "EUR",
   "source": "ft",
   "symbole": "FR0013393329:EUR"
  },
  "FR0013416716": {
-  "cours": 135.88,
+  "cours": 135.75,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
@@ -161,7 +161,7 @@
   "symbole": "FR0013505450"
  },
  "FR0014003IY1": {
-  "cours": 18.86,
+  "cours": 19.0,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
@@ -175,8 +175,8 @@
   "symbole": "FR00140081Y1:EUR"
  },
  "FR0014008M99": {
-  "cours": 123.77,
-  "date": "2026-12-15",
+  "cours": 124.36,
+  "date": "2026-12-16",
   "devise": "EUR",
   "source": "ft",
   "symbole": "FR0014008M99:EUR"
@@ -189,8 +189,8 @@
   "symbole": "FR0014008UN8:EUR"
  },
  "FR0014009BP1": {
-  "cours": 129.11,
-  "date": "2026-12-15",
+  "cours": 129.08,
+  "date": "2026-12-16",
   "devise": "EUR",
   "source": "ft",
   "symbole": "FR0014009BP1:EUR"
@@ -210,15 +210,15 @@
   "symbole": "FR001400EZY8:EUR"
  },
  "FR001400GXY8": {
-  "cours": 121.23,
-  "date": "2026-12-15",
+  "cours": 121.17,
+  "date": "2026-12-16",
   "devise": "EUR",
   "source": "ft",
   "symbole": "FR001400GXY8:EUR"
  },
  "FR001400K2B5": {
-  "cours": 114.33,
-  "date": "2026-12-15",
+  "cours": 114.34,
+  "date": "2026-12-16",
   "devise": "EUR",
   "source": "ft",
   "symbole": "FR001400K2B5:EUR"
@@ -231,8 +231,8 @@
   "symbole": "FR001400KAV4:EUR"
  },
  "FR001400S0Q9": {
-  "cours": 102.66,
-  "date": "2026-12-15",
+  "cours": 102.6,
+  "date": "2026-12-16",
   "devise": "EUR",
   "source": "ft",
   "symbole": "FR001400S0Q9:EUR"
@@ -245,42 +245,42 @@
   "symbole": "FR001400U4S3:EUR"
  },
  "IE000RDRMSD1": {
-  "cours": 9.91,
+  "cours": 10.07,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
   "symbole": "CBUT:FRA:EUR"
  },
  "IE000U9ODG19": {
-  "cours": 8.26,
+  "cours": 8.32,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
   "symbole": "DFND:MIL:EUR"
  },
  "IE00B441G979": {
-  "cours": 111.44,
+  "cours": 111.87,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
   "symbole": "IBCH:FRA:EUR"
  },
  "IE00B4K48X80": {
-  "cours": 103.48,
+  "cours": 103.8,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
   "symbole": "EUNK:FRA:EUR"
  },
  "IE00B5BMR087": {
-  "cours": 718.76,
+  "cours": 719.72,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
   "symbole": "SXR8:FRA:EUR"
  },
  "IE00BF20LF40": {
-  "cours": 10.66,
+  "cours": 10.67,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
@@ -301,21 +301,21 @@
   "symbole": "IE00BF2N0785:EUR"
  },
  "IE00BGHQ0G80": {
-  "cours": 49.74,
+  "cours": 49.8,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
   "symbole": "XMAW:FRA:EUR"
  },
  "IE00BGV5VN51": {
-  "cours": 203.6,
+  "cours": 203.75,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
   "symbole": "XAIX:FRA:EUR"
  },
  "IE00BKBF6H24": {
-  "cours": 10.05,
+  "cours": 10.15,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
@@ -402,7 +402,7 @@
   "symbole": "LU0336083810"
  },
  "LU0496786574": {
-  "cours": 68.21,
+  "cours": 68.43,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
@@ -416,7 +416,7 @@
   "symbole": "LU0823394852:EUR"
  },
  "LU1135865084": {
-  "cours": 4.82,
+  "cours": 4.86,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
@@ -472,35 +472,35 @@
   "symbole": "LU1670707527:EUR"
  },
  "LU1681038243": {
-  "cours": 4.83,
+  "cours": 4.84,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
   "symbole": "6AQQ:FRA:EUR"
  },
  "LU1681041973": {
-  "cours": 257.4,
+  "cours": 257.5,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
   "symbole": "CD9:PAR:EUR"
  },
  "LU1681042435": {
-  "cours": 359.15,
+  "cours": 360.3,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
   "symbole": "CG9:PAR:EUR"
  },
  "LU1681042518": {
-  "cours": 465.6,
+  "cours": 466.3,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
   "symbole": "CV9:PAR:EUR"
  },
  "LU1681043599": {
-  "cours": 685.76,
+  "cours": 691.2,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
@@ -514,7 +514,7 @@
   "symbole": "LU1694789535:EUR"
  },
  "LU1829221024": {
-  "cours": 102.86,
+  "cours": 103.12,
   "date": "2026-12-17",
   "devise": "EUR",
   "source": "ft",
