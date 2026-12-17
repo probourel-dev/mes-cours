@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T16:55:54Z",
+ "at": "2026-12-17T23:06:35Z",
  "taux": {
   "euribor3m": {
    "valeur": 2.951,
@@ -12,7 +12,7 @@
    "source": "Banque de Finlande"
   },
   "cms10": {
-   "valeur": 3.27,
+   "valeur": 3.29,
    "date": "2026-12-17",
    "source": "bluegamma"
   },
