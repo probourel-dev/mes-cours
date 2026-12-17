@@ -77,8 +77,8 @@
   "symbole": "FR0011147594:EUR"
  },
  "FR0011176627": {
-  "cours": 108.1,
-  "date": "2026-12-15",
+  "cours": 108.11,
+  "date": "2026-12-16",
   "devise": "EUR",
   "source": "ft",
   "symbole": "FR0011176627:EUR"
@@ -287,15 +287,15 @@
   "symbole": "DAVV:FRA:EUR"
  },
  "LU0115773425": {
-  "cours": 83.23,
-  "date": "2026-12-15",
+  "cours": 83.56,
+  "date": "2026-12-16",
   "devise": "EUR",
   "source": "ft",
   "symbole": "LU0115773425:EUR"
  },
  "LU0159052710": {
-  "cours": 1098.44,
-  "date": "2026-12-15",
+  "cours": 1112.04,
+  "date": "2026-12-16",
   "devise": "EUR",
   "source": "ft",
   "symbole": "LU0159052710:EUR"
@@ -371,8 +371,8 @@
   "symbole": "LU1165644672:EUR"
  },
  "LU1261432659": {
-  "cours": 26.79,
-  "date": "2026-12-15",
+  "cours": 26.91,
+  "date": "2026-12-16",
   "devise": "EUR",
   "source": "ft",
   "symbole": "LU1261432659:EUR"
