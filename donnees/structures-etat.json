@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T23:06:35Z",
+ "at": "2026-12-18T23:07:29Z",
  "produits": {
   "FRSG00017OC1": {
    "nom": "Rendement Taux Trimestriel Avril 2026",
@@ -7,8 +7,8 @@
    "type": "coupon_conditionnel",
    "sousJacent": "euribor12m",
    "source": "Termes et conditions SG du 26/01/2026 (mail Selencia du 26/02/2026)",
-   "niveau": 3.323,
-   "niveauDate": "2026-12-16",
+   "niveau": 3.331,
+   "niveauDate": "2026-12-17",
    "niveauSource": "Banque de Finlande",
    "seuilCoupon": 2.6,
    "seuilRappel": 2.25,
@@ -36,11 +36,11 @@
    "couponsManques": 2,
    "couponsInconnus": 0,
    "gainEnregistre": 0.0,
-   "ecartCoupon": 0.723,
-   "ecartRappel": 1.073,
+   "ecartCoupon": 0.731,
+   "ecartRappel": 1.081,
    "etat": "ko",
    "prochaine": "2027-01-25",
-   "texte": "Euribor 12 mois à 3,323 % le 16/12/2026, seuil du coupon à 2,60 % : condition non remplie, il manque 0,72 point. Coupons enregistrés : 0 sur 2. Prochaine constatation le 25/01/2027 ; remboursement anticipé possible à partir du 23/04/2027 si le taux est à 2,25 % ou moins."
+   "texte": "Euribor 12 mois à 3,331 % le 17/12/2026, seuil du coupon à 2,60 % : condition non remplie, il manque 0,73 point. Coupons enregistrés : 0 sur 2. Prochaine constatation le 25/01/2027 ; remboursement anticipé possible à partir du 23/04/2027 si le taux est à 2,25 % ou moins."
   },
   "FRSG000182B1": {
    "nom": "Rendement Euribor 3 mois Juillet 2026",
@@ -49,14 +49,14 @@
    "sousJacent": "euribor3m",
    "source": "Termes et conditions SG « Rendement Euribor 3 mois Juillet 2026 – in fine » (mail SG du 08/07/2026)",
    "etat": "ok",
-   "niveau": 2.951,
-   "niveauDate": "2026-12-16",
+   "niveau": 2.932,
+   "niveauDate": "2026-12-17",
    "niveauSource": "Banque de Finlande",
-   "couponIndicatif": 5.049,
+   "couponIndicatif": 5.068,
    "gainEnregistre": 6.0,
    "constatations": [],
    "prochaine": "2027-08-02",
-   "texte": "Coupon de 6 % acquis pour la 1re année. Avec l'Euribor 3 mois à 2,951 % le 16/12/2026, le coupon des années suivantes serait de 5,05 % par an (8 % moins l'Euribor 3 mois), versé au remboursement. Remboursement possible au gré de SG chaque année, prochaine date le 02/08/2027."
+   "texte": "Coupon de 6 % acquis pour la 1re année. Avec l'Euribor 3 mois à 2,932 % le 17/12/2026, le coupon des années suivantes serait de 5,07 % par an (8 % moins l'Euribor 3 mois), versé au remboursement. Remboursement possible au gré de SG chaque année, prochaine date le 02/08/2027."
   },
   "FRSG00016AU4": {
    "nom": "Phoenix Taux Trimestriel Août 2025",
@@ -64,8 +64,8 @@
    "type": "coupon_conditionnel",
    "sousJacent": "cms10",
    "source": "DIC Société Générale (regulatory.sgmarkets.com, 17/12/2026)",
-   "niveau": 3.29,
-   "niveauDate": "2026-12-17",
+   "niveau": 3.26,
+   "niveauDate": "2026-12-18",
    "niveauSource": "bluegamma",
    "seuilCoupon": 3.1,
    "seuilRappel": 2.4,
@@ -117,11 +117,11 @@
    "couponsManques": 2,
    "couponsInconnus": 1,
    "gainEnregistre": 3.5,
-   "ecartCoupon": 0.19,
-   "ecartRappel": 0.89,
+   "ecartCoupon": 0.16,
+   "ecartRappel": 0.86,
    "etat": "limite",
    "prochaine": "2027-02-11",
-   "texte": "CMS 10 ans à 3,290 % le 17/12/2026, seuil du coupon à 3,10 % : condition non remplie, il manque 0,19 point. Coupons enregistrés : 2 sur 5 (1 à vérifier), soit 3,5 % du capital. Prochaine constatation le 11/02/2027 ; remboursement anticipé si le taux est à 2,40 % ou moins."
+   "texte": "CMS 10 ans à 3,260 % le 18/12/2026, seuil du coupon à 3,10 % : condition non remplie, il manque 0,16 point. Coupons enregistrés : 2 sur 5 (1 à vérifier), soit 3,5 % du capital. Prochaine constatation le 11/02/2027 ; remboursement anticipé si le taux est à 2,40 % ou moins."
   },
   "FR3CIBFS6801": {
    "nom": "Taux Rendement Décembre 2024",
@@ -129,8 +129,8 @@
    "type": "coupon_conditionnel",
    "sousJacent": "tec10",
    "source": "DIC Crédit Agricole CIB (documentation.ca-cib.com, 17/12/2026)",
-   "niveau": 4.488,
-   "niveauDate": "2026-12-17",
+   "niveau": 4.516,
+   "niveauDate": "2026-12-18",
    "niveauSource": "Banque de France",
    "seuilCoupon": 3.35,
    "seuilRappel": 2.4,
@@ -158,11 +158,11 @@
    "couponsManques": 2,
    "couponsInconnus": 0,
    "gainEnregistre": 0.0,
-   "ecartCoupon": 1.138,
-   "ecartRappel": 2.088,
+   "ecartCoupon": 1.166,
+   "ecartRappel": 2.116,
    "etat": "ko",
    "prochaine": "2027-12-16",
-   "texte": "TEC 10 à 4,488 % le 17/12/2026, seuil du coupon à 3,35 % : condition non remplie, il manque 1,14 point. Coupons enregistrés : 0 sur 2. Prochaine constatation le 16/12/2027 ; remboursement anticipé si le taux est à 2,40 % ou moins."
+   "texte": "TEC 10 à 4,516 % le 18/12/2026, seuil du coupon à 3,35 % : condition non remplie, il manque 1,17 point. Coupons enregistrés : 0 sur 2. Prochaine constatation le 16/12/2027 ; remboursement anticipé si le taux est à 2,40 % ou moins."
   },
   "FR3CIBFS8468": {
    "nom": "Influence CMS Avril 2025",
@@ -170,8 +170,8 @@
    "type": "coupon_conditionnel",
    "sousJacent": "cms10",
    "source": "Conditions définitives Crédit Agricole CIB (documentation.ca-cib.com, souche 5716, lues le 17/12/2026) : coupon 1,50 % par trimestre si le CMS EUR 10 ans est à 2,90 % ou moins ; remboursement anticipé à 100 % si à 2,20 % ou moins (partie A, 16 a iv), constatations n° 4 à 47 ; échéance 27/04/2037",
-   "niveau": 3.29,
-   "niveauDate": "2026-12-17",
+   "niveau": 3.26,
+   "niveauDate": "2026-12-18",
    "niveauSource": "bluegamma",
    "seuilCoupon": 2.9,
    "seuilRappel": 2.2,
@@ -231,11 +231,11 @@
    "couponsManques": 3,
    "couponsInconnus": 1,
    "gainEnregistre": 3.0,
-   "ecartCoupon": 0.39,
-   "ecartRappel": 1.09,
+   "ecartCoupon": 0.36,
+   "ecartRappel": 1.06,
    "etat": "ko",
    "prochaine": "2027-01-11",
-   "texte": "CMS 10 ans à 3,290 % le 17/12/2026, seuil du coupon à 2,90 % : condition non remplie, il manque 0,39 point. Coupons enregistrés : 2 sur 6 (1 à vérifier), soit 3 % du capital. Prochaine constatation le 11/01/2027 ; remboursement anticipé si le taux est à 2,20 % ou moins."
+   "texte": "CMS 10 ans à 3,260 % le 18/12/2026, seuil du coupon à 2,90 % : condition non remplie, il manque 0,36 point. Coupons enregistrés : 2 sur 6 (1 à vérifier), soit 3 % du capital. Prochaine constatation le 11/01/2027 ; remboursement anticipé si le taux est à 2,20 % ou moins."
   },
   "FRSG00030PZ2": {
    "nom": "Note Taux Fixe Décembre 2026",
