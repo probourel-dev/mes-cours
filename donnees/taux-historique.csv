@@ -6409,9 +6409,13 @@ date;taux;valeur;source
 2026-12-16;euribor12m;3.323;Banque de Finlande
 2026-12-16;euribor3m;2.951;Banque de Finlande
 2026-12-16;tec10;4.408;Banque de France
-2026-12-17;cms10;3.29;bluegamma (clôture)
+2026-12-17;cms10;3.28;bluegamma (clôture)
 2026-12-17;euribor12m;3.331;Banque de Finlande
 2026-12-17;euribor3m;2.932;Banque de Finlande
 2026-12-17;tec10;4.488;Banque de France
-2026-12-18;cms10;3.26;bluegamma
+2026-12-18;cms10;3.26;bluegamma (clôture)
+2026-12-18;euribor12m;3.348;Banque de Finlande
+2026-12-18;euribor3m;2.931;Banque de Finlande
 2026-12-18;tec10;4.516;Banque de France
+2026-12-21;cms10;3.3;bluegamma (clôture)
+2026-12-21;tec10;4.539;Banque de France
