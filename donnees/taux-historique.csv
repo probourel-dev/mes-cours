@@ -6431,3 +6431,6 @@ date;taux;valeur;source
 2026-12-23;tec10;4.656;Banque de France
 2026-12-24;euribor12m;3.369;euribor-rates.eu
 2026-12-24;euribor3m;2.971;euribor-rates.eu
+2026-12-25;cms10;3.35;bluegamma (clôture)
+2026-12-28;cms10;3.36;bluegamma (clôture)
+2026-12-28;tec10;4.711;Banque de France

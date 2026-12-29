@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T23:36:48Z",
+ "at": "2026-12-29T02:40:16Z",
  "taux": {
   "euribor3m": {
    "valeur": 2.971,
@@ -12,13 +12,13 @@
    "source": "euribor-rates.eu"
   },
   "cms10": {
-   "valeur": 3.35,
-   "date": "2026-12-23",
+   "valeur": 3.36,
+   "date": "2026-12-28",
    "source": "bluegamma (clôture)"
   },
   "tec10": {
-   "valeur": 4.656,
-   "date": "2026-12-23",
+   "valeur": 4.711,
+   "date": "2026-12-28",
    "source": "Banque de France"
   }
  },
