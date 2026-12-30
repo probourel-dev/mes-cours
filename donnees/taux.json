@@ -1,24 +1,24 @@
 {
- "at": "2026-12-29T02:40:16Z",
+ "at": "2026-12-30T01:01:34Z",
  "taux": {
   "euribor3m": {
-   "valeur": 2.971,
-   "date": "2026-12-24",
-   "source": "euribor-rates.eu"
+   "valeur": 2.972,
+   "date": "2026-12-28",
+   "source": "Banque de Finlande"
   },
   "euribor12m": {
-   "valeur": 3.369,
-   "date": "2026-12-24",
-   "source": "euribor-rates.eu"
+   "valeur": 3.38,
+   "date": "2026-12-28",
+   "source": "Banque de Finlande"
   },
   "cms10": {
-   "valeur": 3.36,
-   "date": "2026-12-28",
+   "valeur": 3.39,
+   "date": "2026-12-29",
    "source": "bluegamma (clôture)"
   },
   "tec10": {
-   "valeur": 4.711,
-   "date": "2026-12-28",
+   "valeur": 4.757,
+   "date": "2026-12-29",
    "source": "Banque de France"
   }
  },
