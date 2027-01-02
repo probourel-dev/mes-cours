@@ -1,14 +1,14 @@
 {
- "at": "2027-01-01T00:58:42Z",
+ "at": "2027-01-02T00:59:12Z",
  "taux": {
   "euribor3m": {
-   "valeur": 2.962,
-   "date": "2026-12-30",
+   "valeur": 2.98,
+   "date": "2026-12-31",
    "source": "Banque de Finlande"
   },
   "euribor12m": {
-   "valeur": 3.366,
-   "date": "2026-12-30",
+   "valeur": 3.338,
+   "date": "2026-12-31",
    "source": "Banque de Finlande"
   },
   "cms10": {

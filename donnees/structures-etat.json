@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T00:58:42Z",
+ "at": "2027-01-02T00:59:12Z",
  "produits": {
   "FRSG00017OC1": {
    "nom": "Rendement Taux Trimestriel Avril 2026",
@@ -7,8 +7,8 @@
    "type": "coupon_conditionnel",
    "sousJacent": "euribor12m",
    "source": "Termes et conditions SG du 26/01/2026 (mail Selencia du 26/02/2026)",
-   "niveau": 3.366,
-   "niveauDate": "2026-12-30",
+   "niveau": 3.338,
+   "niveauDate": "2026-12-31",
    "niveauSource": "Banque de Finlande",
    "seuilCoupon": 2.6,
    "seuilRappel": 2.25,
@@ -36,11 +36,11 @@
    "couponsManques": 2,
    "couponsInconnus": 0,
    "gainEnregistre": 0.0,
-   "ecartCoupon": 0.766,
-   "ecartRappel": 1.116,
+   "ecartCoupon": 0.738,
+   "ecartRappel": 1.088,
    "etat": "ko",
    "prochaine": "2027-01-25",
-   "texte": "Euribor 12 mois à 3,366 % le 30/12/2026, seuil du coupon à 2,60 % : condition non remplie, il manque 0,77 point. Coupons enregistrés : 0 sur 2. Prochaine constatation le 25/01/2027 ; remboursement anticipé possible à partir du 23/04/2027 si le taux est à 2,25 % ou moins."
+   "texte": "Euribor 12 mois à 3,338 % le 31/12/2026, seuil du coupon à 2,60 % : condition non remplie, il manque 0,74 point. Coupons enregistrés : 0 sur 2. Prochaine constatation le 25/01/2027 ; remboursement anticipé possible à partir du 23/04/2027 si le taux est à 2,25 % ou moins."
   },
   "FRSG000182B1": {
    "nom": "Rendement Euribor 3 mois Juillet 2026",
@@ -49,14 +49,14 @@
    "sousJacent": "euribor3m",
    "source": "Termes et conditions SG « Rendement Euribor 3 mois Juillet 2026 – in fine » (mail SG du 08/07/2026)",
    "etat": "ok",
-   "niveau": 2.962,
-   "niveauDate": "2026-12-30",
+   "niveau": 2.98,
+   "niveauDate": "2026-12-31",
    "niveauSource": "Banque de Finlande",
-   "couponIndicatif": 5.038,
+   "couponIndicatif": 5.02,
    "gainEnregistre": 6.0,
    "constatations": [],
    "prochaine": "2027-08-02",
-   "texte": "Coupon de 6 % acquis pour la 1re année. Avec l'Euribor 3 mois à 2,962 % le 30/12/2026, le coupon des années suivantes serait de 5,04 % par an (8 % moins l'Euribor 3 mois), versé au remboursement. Remboursement possible au gré de SG chaque année, prochaine date le 02/08/2027."
+   "texte": "Coupon de 6 % acquis pour la 1re année. Avec l'Euribor 3 mois à 2,980 % le 31/12/2026, le coupon des années suivantes serait de 5,02 % par an (8 % moins l'Euribor 3 mois), versé au remboursement. Remboursement possible au gré de SG chaque année, prochaine date le 02/08/2027."
   },
   "FRSG00016AU4": {
    "nom": "Phoenix Taux Trimestriel Août 2025",
